@@ -1,0 +1,65 @@
+işletim sistemimize özel fedora 43 tabanlı olan Ro-ASD için bir Tez Ayarlar uygulaması yapacağız
+
+
+burada temel amacımız birçok tema bulunduran bu kendi dağıtımımız da kde nin düzgün bir şekilde uyum sağlayamamasından kaynaklı
+belirli betiklerle temamızı istediğimiz şekilde ayarlatabilmek sisteme ancak bunu yapmaya uygulama bittikten sonra en son bakacağız
+
+gereksinimlerimizde uygulamanın kde ile uyumlu ve hızlı çalışması söz konusu çünkü bu bir sistem uygulaması kötü cihazlarda dahi hızlı çalışabilmeli
+
+programda sol tarafa dayalı bir sidebar üzerine imleç geldiğinde sağa doğru genişleyebilecek şık bir animasyonla
+
+uygulamadaki amaç tüm ayarlar değil sadece basit hızlı ulaşılabilmesi gereken ayarlar olabildiğince minimal olmalı 
+ayrıca sidebar ın en aşağısında Detaylı Ayarlar seçeneği olacak ve doğrudan kde ayarlarına yollayacak
+
+sidebarda bulunması gerekenler 
+
+İlk başlık = Bağlantılar
+başlığın altında 
+Wifi&Ethernet 
+Bluetooth
+ikinci başlık = Temalar
+Genel Tema
+Duvar Kağıdı
+üçüncü başlık = Sistem
+başlığın altında 
+Ekranlar
+Ses
+Güç Yönetimi
+dördüncü başlık = Cihazlar
+Fare ve Dokunmatik Yüzey
+son başlık beşinci olan olan = Hakkında
+Sistem 
+en altta da Detaylı Ayarlar seçeneği
+olacak şeklinde
+
+
+phase 1=
+Uygulamayı çalıştıracak ve sidebarı görüp tıklayabileceğimiz kadar ilerle ardından kendim çalıştırıp test yapacağım 
+animasyonlar ve temel arayüz orada bitmiş olsun
+sağ kısımda kalacak olan esas ayar yerleri bu aşamada yapılmayacak orası boş kalabilir. 
+
+phase 2=
+ayarlar için gerekli hazırlıkları yapalım araştırmaları yapalım ihtiyacımız olan ayarlar linux te fedora 43 de nerelerde bulunuyor bunu önce bi bilelim
+ağ ayarları için Kablolu internetin bağlı olup olmadığını gösteren bir kısım altında da wifi bölümü olacak wifiler bu uygulamaya girdiğinde otomatik aranmaya başlayacak
+ardından listelenecek bir ağa tıklandığında pop up ile bağlanma kısmı çıkacak velaslı kelam tam anlamıyla bir ağ bağlantısı yapma yeri olacak elle tekrar tekrar
+arama yapmamızı sağlacayacak bir wifi yenileneme butonu sadece yenileme işareti koysan yeter butona
+bluetooth a basıldığı anda aramaya başlayacak olan ve listeleme yapıp bluetooth bağlaması yapacak olan yer eğer ki bluetooth pin isteyen bir cihaz olursa
+onun içinde bir pop up gerekli ama her bluetooth cihazı için değil sadece pin isteyenler için
+
+temalar kısmını şimdilik atlıyoruz
+
+burada sadece ekran isimleri yazacak atıyorum 1.laptop 2.gigabytemonitör 
+ikisinden sadece birisi seçilebilir atıyorum laptopmonitörü seçildi ise onun yanında bir tik işareti çıkacak aşağıdaki boş alana çözünürlüğü ölçek oranı ve hz değeri
+değiştirebileceğimiz bir yer açılacak yukarıdan diğer monitörü seçtiğimizde o alttaki seçenekler kısmı onun için açılacak
+
+ses için şu şekilde sağa sola kaydırabileceğimiz bir ses barı onun altında da ekolayzer ve onun içerisinde bir kaç hazır seçenek
+güç gönetimi kde ile eşdeğer çalışacak güç tasarrufu dengeli ve performans olarak bir bar üzerinde sürüklenebilir seçeneğe sahip olacak ve kde de ona göre
+güç modunu değiştirebilir
+fare için hassasiyeti ayarlayabilecek fare ivmesini arttırıp azaltabilecek veya kapatabilecek
+Sistemdeki kısımda da bilgisayarın teknik özellikleri mesela Makine adı profil resmi oturumun ondan sonra isim işletim sisteminin adı Ro-ASD Sürümü 1.0 gibi gibi
+başka şeyler gerekirse ben unuttuysam bu sistem kısmına sen de ekleme yapabilirsin.
+
+birde en altta kde ayarlarını açabilecek olan o buton olacak
+
+phase 3 
+tema için gereken dosyalar olduğunda burayı değiştireceğim şimdilik kapalı duracak

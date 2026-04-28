@@ -1,0 +1,5 @@
+--resource
+/home/smurat/Ro-ASD/Ro-Settings/build/.qt/rcc/qmake_RoSettings.qrc
+--resource
+/home/smurat/Ro-ASD/Ro-Settings/build/.qt/rcc/ro-settings_raw_qml_0.qrc
+/qt/qml/RoSettings/qml/Main.qml

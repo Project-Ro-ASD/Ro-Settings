@@ -1,0 +1,77 @@
+Ro-ASD Tez Ayarlar - Sonradan Yapilabilecekler (Backlog)
+Tarih: 2026-04-28
+
+Secilen Temel Kararlar (kilitlenenler):
+- Teknoloji: Qt 6 + QML/Kirigami + C++ (KDE uyumu ve performans icin)
+- Sidebar: Hover + pinlenebilir
+- Ag: 802.1X/Enterprise (or. eduroam) desteklenecek, ancak simdi degil
+- Bluetooth: Temel tarama/eslestirme/baglanma + PIN popup (gereken cihazlarda)
+- Ekran: Cozunurluk / olcek / Hz
+- Ses: Temel ses seviyesi + cikis cihazi (EQ sonraya)
+- Fare/Touchpad: Temel ayarlar, ileri ayarlar KDE tarafina birakilabilir
+- Detayli Ayarlar butonu: systemsettings acacak
+- Dagitim: RPM ile sisteme gomulu dagitim
+
+Kisa Vadede Ertelenenler (Phase 2 sonrasi):
+1) 802.1X / Enterprise Wi-Fi Profilleri
+- EAP yontemleri: PEAP, TTLS, TLS
+- CA sertifika secimi/dogrulama akisi
+- Kimlik bilgisi saklama politikasi (KWallet/secret store)
+- Kurumsal profil sablonlari (Universite/okul profili)
+
+2) Tema Modulu (Phase 3)
+- Ro-ASD tema betiklerinin GUI entegrasyonu
+- One-click tema presetleri
+- Geri alma (rollback) ve "varsayilana don" akisi
+
+3) Gelismis Ses
+- Gercek sistem EQ entegrasyonu
+- Hazir EQ profilleri + kullanici profili kaydetme
+- Cihaz bazli ses profili (kulaklik/hoparlor ayrik)
+
+4) Gelismis Ekran Yonetimi
+- Coklu monitor konumlandirma (sol-sag-ust-alt)
+- Rotasyon
+- Profil kaydet/yukle (ev/ofis/sunum)
+
+5) Gelismis Bluetooth
+- Cihaz guven seviyesi ve otomatik baglanma kurallari
+- Gelismis hata tanilama (pairing timeout, auth fail)
+
+6) Sistem Bilgisi Modulu Genisletme
+- CPU/RAM/GPU/depolama ozet kartlari
+- Surum, kernel, masaustu ortami, firmware bilgisi
+
+Mimari Oneriler (ileride teknik borcu azaltir):
+1) Moduler backend:
+- Her ayar alani icin ayri servis katmani (Ag, BT, Ekran, Ses, Guc, Giris)
+- UI ile backend arasinda temiz interface (test ve bakim kolayligi)
+
+2) Yetki ve guvenlik:
+- Gerekli degisiklikler icin polkit kurallari
+- Yetki gerektiren islemlerde net hata/geri bildirim akisi
+
+3) Test stratejisi:
+- Birim test: backend servisleri
+- Entegrasyon test: D-Bus mocklari ile kritik akislar
+- Smoke test: uygulama acilisi + sidebar gezinmesi
+
+4) Tanimlama ve gozlemlenebilirlik:
+- Kullaniciya anlasilir hata kodlari/mesajlari
+- Debug log seviyesi (gelistirme surumunde acik)
+
+Paketleme ve Dagitim Sonrasi Oneriler:
+1) RPM paketinde:
+- systemd servis bagimliliklari ve runtime kontrolleri
+- Gerekli D-Bus/polkit dosyalarinin dogru paketlenmesi
+
+2) Surumleme:
+- Semantik surumleme (1.0.0, 1.1.0, ...)
+- Changelog zorunlulugu
+
+3) Geri bildirim:
+- Uygulama icinde "Hata Bildir" kisayolu (issue template ile)
+
+Not:
+- 802.1X konusu kritik (eduroam vb.) oldugu icin tasarim asamasinda ayri ele alinacak.
+- Once temel akislari stabil hale getirip, sonra kurumsal/gelismis ozelliklere gecmek dogru yol.

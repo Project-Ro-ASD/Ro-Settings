@@ -1,0 +1,271 @@
+{
+    "classes": [
+        {
+            "className": "SettingsBridge",
+            "lineNumber": 7,
+            "methods": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 14,
+                    "name": "openDetailedSettings",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 1,
+                    "isConst": true,
+                    "lineNumber": 15,
+                    "name": "backendReadiness",
+                    "returnType": "QVariantList"
+                },
+                {
+                    "access": "public",
+                    "index": 2,
+                    "isConst": true,
+                    "lineNumber": 16,
+                    "name": "systemInfo",
+                    "returnType": "QVariantMap"
+                },
+                {
+                    "access": "public",
+                    "index": 3,
+                    "isConst": true,
+                    "lineNumber": 17,
+                    "name": "networkSnapshot",
+                    "returnType": "QVariantMap"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "ssid",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "password",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "security",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 4,
+                    "isConst": true,
+                    "lineNumber": 18,
+                    "name": "connectToWifi",
+                    "returnType": "QVariantMap"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "triggerScan",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 5,
+                    "isConst": true,
+                    "lineNumber": 21,
+                    "name": "bluetoothSnapshot",
+                    "returnType": "QVariantMap"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "address",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "pin",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 6,
+                    "isConst": true,
+                    "lineNumber": 22,
+                    "name": "connectBluetoothDevice",
+                    "returnType": "QVariantMap"
+                },
+                {
+                    "access": "public",
+                    "index": 7,
+                    "isConst": true,
+                    "lineNumber": 24,
+                    "name": "displaySnapshot",
+                    "returnType": "QVariantMap"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "outputId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "modeLabel",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "scale",
+                            "type": "double"
+                        }
+                    ],
+                    "index": 8,
+                    "isConst": true,
+                    "lineNumber": 25,
+                    "name": "applyDisplaySettings",
+                    "returnType": "QVariantMap"
+                },
+                {
+                    "access": "public",
+                    "index": 9,
+                    "isConst": true,
+                    "lineNumber": 28,
+                    "name": "audioSnapshot",
+                    "returnType": "QVariantMap"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "percent",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 10,
+                    "isConst": true,
+                    "lineNumber": 29,
+                    "name": "setAudioVolume",
+                    "returnType": "QVariantMap"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "muted",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 11,
+                    "isConst": true,
+                    "lineNumber": 30,
+                    "name": "setAudioMuted",
+                    "returnType": "QVariantMap"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "outputId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 12,
+                    "isConst": true,
+                    "lineNumber": 31,
+                    "name": "setDefaultAudioOutput",
+                    "returnType": "QVariantMap"
+                },
+                {
+                    "access": "public",
+                    "index": 13,
+                    "isConst": true,
+                    "lineNumber": 32,
+                    "name": "powerSnapshot",
+                    "returnType": "QVariantMap"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "profileId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 14,
+                    "isConst": true,
+                    "lineNumber": 33,
+                    "name": "setPowerProfile",
+                    "returnType": "QVariantMap"
+                },
+                {
+                    "access": "public",
+                    "index": 15,
+                    "isConst": true,
+                    "lineNumber": 34,
+                    "name": "inputDevicesSnapshot",
+                    "returnType": "QVariantMap"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "pointerAcceleration",
+                            "type": "double"
+                        },
+                        {
+                            "name": "accelerationEnabled",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 16,
+                    "isConst": true,
+                    "lineNumber": 35,
+                    "name": "applyMouseSettings",
+                    "returnType": "QVariantMap"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "deviceId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "enabled",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "tapToClick",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "disableWhileTyping",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "pointerAcceleration",
+                            "type": "double"
+                        },
+                        {
+                            "name": "accelerationEnabled",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 17,
+                    "isConst": true,
+                    "lineNumber": 38,
+                    "name": "applyTouchpadSettings",
+                    "returnType": "QVariantMap"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "SettingsBridge",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "settingsbridge.h",
+    "outputRevision": 69
+}

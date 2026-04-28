@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/RoSettings">/home/smurat/Ro-ASD/Ro-Settings/build/RoSettings</file>
+
+  </qresource>
+</RCC>

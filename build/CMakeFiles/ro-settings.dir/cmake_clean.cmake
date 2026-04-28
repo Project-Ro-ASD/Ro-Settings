@@ -1,0 +1,40 @@
+file(REMOVE_RECURSE
+  ".qt/rcc/qrc_qmake_RoSettings.cpp"
+  ".qt/rcc/qrc_ro-settings_raw_qml_0.cpp"
+  ".rcc/qmlcache/ro-settings_qml/Main_qml.cpp"
+  ".rcc/qmlcache/ro-settings_qml/Main_qml.cpp.aotstats"
+  ".rcc/qmlcache/ro-settings_qmlcache_loader.cpp"
+  "CMakeFiles/ro-settings.dir/link.d"
+  "CMakeFiles/ro-settings_autogen.dir/AutogenUsed.txt"
+  "CMakeFiles/ro-settings_autogen.dir/ParseCache.txt"
+  "ro-settings_autogen"
+  "CMakeFiles/ro-settings.dir/build/.qt/rcc/qrc_qmake_RoSettings.cpp.o"
+  "CMakeFiles/ro-settings.dir/build/.qt/rcc/qrc_qmake_RoSettings.cpp.o.d"
+  "CMakeFiles/ro-settings.dir/build/.qt/rcc/qrc_ro-settings_raw_qml_0.cpp.o"
+  "CMakeFiles/ro-settings.dir/build/.qt/rcc/qrc_ro-settings_raw_qml_0.cpp.o.d"
+  "CMakeFiles/ro-settings.dir/build/.rcc/qmlcache/ro-settings_qml/Main_qml.cpp.o"
+  "CMakeFiles/ro-settings.dir/build/.rcc/qmlcache/ro-settings_qml/Main_qml.cpp.o.d"
+  "CMakeFiles/ro-settings.dir/build/.rcc/qmlcache/ro-settings_qmlcache_loader.cpp.o"
+  "CMakeFiles/ro-settings.dir/build/.rcc/qmlcache/ro-settings_qmlcache_loader.cpp.o.d"
+  "CMakeFiles/ro-settings.dir/ro-settings_autogen/mocs_compilation.cpp.o"
+  "CMakeFiles/ro-settings.dir/ro-settings_autogen/mocs_compilation.cpp.o.d"
+  "CMakeFiles/ro-settings.dir/ro-settings_qmltyperegistrations.cpp.o"
+  "CMakeFiles/ro-settings.dir/ro-settings_qmltyperegistrations.cpp.o.d"
+  "CMakeFiles/ro-settings.dir/src/main.cpp.o"
+  "CMakeFiles/ro-settings.dir/src/main.cpp.o.d"
+  "CMakeFiles/ro-settings.dir/src/settingsbridge.cpp.o"
+  "CMakeFiles/ro-settings.dir/src/settingsbridge.cpp.o.d"
+  "RoSettings/ro-settings.qmltypes"
+  "meta_types/qt6ro-settings_metatypes.json"
+  "meta_types/qt6ro-settings_metatypes.json.gen"
+  "meta_types/ro-settings_json_file_list.txt"
+  "meta_types/ro-settings_json_file_list.txt.timestamp"
+  "ro-settings"
+  "ro-settings.pdb"
+  "ro-settings_qmltyperegistrations.cpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/ro-settings.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

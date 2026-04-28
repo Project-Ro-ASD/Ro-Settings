@@ -1,0 +1,14 @@
+-rootPath
+/home/smurat/Ro-ASD/Ro-Settings
+-cmake-output
+-output-file
+/home/smurat/Ro-ASD/Ro-Settings/build/.qt/qml_imports/ro-settings_build.cmake
+-importPath
+/home/smurat/Ro-ASD/Ro-Settings/build
+-importPath
+/home/smurat/Ro-ASD/Ro-Settings/build/RoSettings
+-importPath
+/usr/lib64/qt6/qml
+-qrcFiles
+/home/smurat/Ro-ASD/Ro-Settings/build/.qt/rcc/qmake_RoSettings.qrc
+/home/smurat/Ro-ASD/Ro-Settings/build/.qt/rcc/ro-settings_raw_qml_0.qrc

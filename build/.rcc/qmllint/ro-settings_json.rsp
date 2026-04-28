@@ -1,0 +1,16 @@
+--bare
+-I
+/home/smurat/Ro-ASD/Ro-Settings/build
+-I
+/home/smurat/Ro-ASD/Ro-Settings/build/RoSettings
+-I
+/home/smurat/Ro-ASD/Ro-Settings/build
+-I
+/usr/lib64/qt6/qml
+--resource
+/home/smurat/Ro-ASD/Ro-Settings/build/.qt/rcc/qmake_RoSettings.qrc
+--resource
+/home/smurat/Ro-ASD/Ro-Settings/build/.qt/rcc/ro-settings_raw_qml_0.qrc
+/home/smurat/Ro-ASD/Ro-Settings/qml/Main.qml
+--json
+/home/smurat/Ro-ASD/Ro-Settings/build/ro-settings_qmllint.json

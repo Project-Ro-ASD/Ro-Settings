@@ -1,0 +1,6 @@
+module RoSettings
+typeinfo ro-settings.qmltypes
+prefer :/qt/qml/RoSettings/
+Main 1.0 qml/Main.qml
+depends QtQuick
+
